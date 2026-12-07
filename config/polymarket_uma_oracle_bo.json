@@ -1,0 +1,7 @@
+{
+  "package": "polymarket-uma-oracle-bot",
+  "target": "Polymarket UMA Optimistic Oracle Resolution & Dispute Monitor",
+  "version": "v2.2.0",
+  "arch": "x86_64",
+  "salt": "5364a0"
+}
