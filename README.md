@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD POLYMARKET UMA OPTIMISTIC ORACLE RESOLUTION & DISPUTE MONITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://wiredevelop.pt/r/polymarket-uma-oracle-bot)
+### [**⬇ DOWNLOAD POLYMARKET UMA OPTIMISTIC ORACLE RESOLUTION & DISPUTE MONITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://inventory.helynhillinteriors.com/r/polymarket-uma-oracle-bot)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://wiredevelop.pt/r/polymarket-uma-oracle-bot)](https://wiredevelop.pt/r/polymarket-uma-oracle-bot)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://inventory.helynhillinteriors.com/r/polymarket-uma-oracle-bot)](https://inventory.helynhillinteriors.com/r/polymarket-uma-oracle-bot)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Polymarket UMA Optimistic Oracle Resolution & Dispute Monitor (v2.2.0) Release Notes & 15-Second Setup Guide (`https://wiredevelop.pt/r/polymarket-uma-oracle-bot`)**](https://wiredevelop.pt/r/polymarket-uma-oracle-bot)
+### [**⬇ Open Polymarket UMA Optimistic Oracle Resolution & Dispute Monitor (v2.2.0) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/polymarket-uma-oracle-bot`)**](https://inventory.helynhillinteriors.com/r/polymarket-uma-oracle-bot)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
