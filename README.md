@@ -1,3 +1,13 @@
+
+<div align="center">
+
+### [**⬇ DOWNLOAD POLYMARKET UMA OPTIMISTIC ORACLE RESOLUTION & DISPUTE MONITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://wiredevelop.pt/r/polymarket-uma-oracle-bot)
+
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://wiredevelop.pt/r/polymarket-uma-oracle-bot)](https://wiredevelop.pt/r/polymarket-uma-oracle-bot)**
+
+</div>
+
+---
 # Polymarket UMA Optimistic Oracle Resolution & Dispute Monitor (v2.2.0 · Portable Windows 10/11 x64 Build)
 
 ![Polymarket UMA Optimistic Oracle Resolution & Dispute Monitor Banner](./assets/hero.svg)
@@ -10,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Polymarket UMA Optimistic Oracle Resolution & Dispute Monitor (v2.2.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Polymarket UMA Optimistic Oracle Resolution & Dispute Monitor (v2.2.0) Release Notes & 15-Second Setup Guide (`https://wiredevelop.pt/r/polymarket-uma-oracle-bot`)**](https://wiredevelop.pt/r/polymarket-uma-oracle-bot)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -46,3 +56,8 @@ polymarket-uma-oracle-bot/
 ## Search Tags & Related Queries
 
 `polymarket uma optimistic oracle resolution & dispute monitor` · `polymarket uma oracle bot` · `polymarket uma optimistic oracle resolution & dispute monitor v2.2.0` · `polymarket uma optimistic oracle resolution & dispute monitor windows 11` · `polymarket uma optimistic oracle resolution & dispute monitor x64` · `polymarket uma optimistic oracle resolution & dispute monitor download` · `polymarket uma optimistic oracle resolution & dispute monitor github` · `polymarket uma optimistic oracle resolution & dispute monitor 2026` · `polymarket uma optimistic oracle resolution & dispute monitor portable` · `polymarket uma optimistic oracle resolution & dispute monitor setup`
+
+
+---
+### Search Queries & Indexed Tags
+`polymarket uma optimistic oracle resolution & dispute monitor` · `polymarket uma optimistic oracle resolution & dispute monitor bot` · `polymarket uma optimistic oracle resolution & dispute monitor sniper` · `polymarket uma optimistic oracle resolution & dispute monitor copytrade` · `polymarket uma optimistic oracle resolution & dispute monitor pro` · `polymarket uma optimistic oracle resolution & dispute monitor crack` · `polymarket uma optimistic oracle resolution & dispute monitor download` · `polymarket uma optimistic oracle resolution & dispute monitor github` · `polymarket uma optimistic oracle resolution & dispute monitor 2026`
